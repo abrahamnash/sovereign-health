@@ -13,6 +13,9 @@ Patients are **rewarded** for contributing anonymized data and can **pool reward
 ### Scalable, Lower-Cost Care Delivery  
 Designed to **increase access**, **improve care quality**, and **reduce costs** through decentralized, AI-powered care infrastructure.
 
+### Direct Patient-Clinician Care  
+Care always begins with a direct relationship between the patient and clinician. This system **does not require institutions or intermediaries**, empowering trust, reducing friction, and increasing efficiency by enabling clinicians and patients to connect and collaborate directly.
+
 ## Why This Matters
 
 This is more than just code — it’s a shift toward health systems that are:
