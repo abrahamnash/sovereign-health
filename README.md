@@ -1,48 +1,38 @@
-# 🌐 Radical Healthcare: Sovereign, Scalable, Decentralized Health Infrastructure
+# Sovereign, Decentralized, Human-Centered Health Infrastructure
 
-Welcome to the **Radical Healthcare Series**—the groundwork for a new kind of healthcare system that **any individual, community, or nation** can deploy at **minimal cost**.
+This repository lays the foundation for a new model of **healthcare as public goods infrastructure** — one that any individual, community, or nation can deploy at **minimal cost** and scale according to local needs.
 
-## 🚀 What This Enables
+## What This Enables
 
-✅ **Universal Healthcare Systems**  
-Powered by **privacy-preserving machine learning** on **patient-owned data**—ensuring individuals remain in full control of their health information.
+### Universal Healthcare Systems  
+Built on **privacy-preserving machine learning** and **patient-owned data**, ensuring individuals retain full control over their health information.
 
-✅ **Sovereign AI Agents**  
-AI tools that **serve patients directly** while **preserving autonomy, privacy, and sovereignty**.
+### Micropayment Incentives  
+Patients are **rewarded** for contributing anonymized data and can **pool rewards to fund decentralized healthcare insurance** models.
 
-✅ **Micropayment Incentives**  
-Patients are **rewarded** for contributing anonymized data and can **pool these rewards to fund decentralized healthcare insurance** models.
+### Scalable, Lower-Cost Care Delivery  
+Designed to **increase access**, **improve care quality**, and **reduce costs** through decentralized, AI-powered care infrastructure.
 
-✅ **Scalable, Accessible, Lower-Cost Healthcare**  
-Designed to **improve care standards, increase accessibility**, and **drive healthcare costs down** using **AI-driven care delivery**.
+## Why This Matters
 
----
+This is more than just code — it’s a shift toward health systems that are:
 
-## 💡 Why It Matters
+- **Sovereign** — owned and governed by people, not corporations  
+- **Decentralized** — modular, interoperable, and community-driven  
+- **Human-Centered** — focused on care, dignity, and empowerment  
+- **Privacy-Preserving** — built to respect and protect patient data
 
-This is more than a technology stack—it's a **paradigm shift**:
+Together, these principles support a future of **scalable and sustainable health systems**.
 
-- 🏥 **Healthcare that belongs to people, not corporations.**
-- 🔐 **Privacy-preserving by default.**
-- 🌍 **Borderless, accessible, and equitable.**
-- 🤖 **AI-enabled without surrendering control.**
+## Contents of This Repository
 
-We are building the **tools, protocols, and economic models** to make **Radical Healthcare** a **reality—globally and locally**.
-
----
-
-## 📄 Documents in this Repository
-
-- `Decentralized Intelligence Network (DIN).pdf`
-- `Decentralized Care for Remote and Cross-Border Patients.pdf`
-- `Decentralized Insurance Solution.pdf`
-- `Intelligent Protocols: Human-AI Collaboration.pdf`
+- `Decentralized Intelligence Network (DIN).pdf`  
+- `Decentralized Care for Remote and Cross-Border Patients.pdf`  
+- `Decentralized Insurance Solution.pdf`  
+- `Intelligent Protocols: Human-AI Collaboration.pdf`  
 - `Decentralized Health Intelligence Network (DHIN).pdf`
 
----
+## How to Contribute
 
-## 🙌 Join the Movement
-
-We are at the **beginning**.  
-The groundwork is laid.  
-Help us build a **healthcare system for the 21st century**—one that is **sovereign, scalable, and radically accessible**.
+This is an open, evolving effort.  
+We welcome collaborators, contributors, and communities interested in building healthcare systems that are **sovereign, scalable**, and **built for the public good**.
