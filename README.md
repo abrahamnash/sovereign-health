@@ -29,11 +29,11 @@ Together, these principles support a future of **scalable and sustainable health
 
 ## Contents of This Repository
 
-- `Decentralized Intelligence Network (DIN).pdf`  
-- `Decentralized Care for Remote and Cross-Border Patients.pdf`  
-- `Decentralized Insurance Solution.pdf`  
-- `Intelligent Protocols: Human-AI Collaboration.pdf`  
+- `Decentralized Intelligence Network (DIN).pdf`
 - `Decentralized Health Intelligence Network (DHIN).pdf`
+- `Decentralized Insurance Solution.pdf`
+- `Decentralized Care for Remote and Cross-Border Patients.pdf`  
+- `Intelligent Protocols: Human-AI Collaboration.pdf`  
 
 ## How to Contribute
 
